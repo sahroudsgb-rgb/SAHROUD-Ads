@@ -3,10 +3,23 @@
   "updated_at": "2026-12-24",
   "ads": [
     {
+      "id": "gambegam-home",
+      "slot": 1,
+      "image": "https://raw.githubusercontent.com/sahroudsgb-rgb/SAHROUD-Ads/main/ad-01.png",
+      "title": "گام‌به‌گام تا موفقیت",
+      "description": "برنامه‌ریزی، مطالعه و گزارش عملکرد؛ هر روز یک قدم نزدیک‌تر به هدف.",
+      "url": "https://sahroud.ir/",
+      "active": true,
+      "placement": [
+        "gambegam"
+      ]
+    },
+    {
       "id": "leng-dampaei",
+      "slot": 2,
       "image": "https://raw.githubusercontent.com/sahroudsgb-rgb/SAHROUD-Ads/main/ad-02.png",
-      "title": "لنگ دمپایی",
-      "description": "مشاهده اطلاعات و ورود به کانال ایتا",
+      "title": "لنگ دمپایی شاهرود",
+      "description": "طنز و سرگرمی؛ برای چند لحظه خنده و حال بهتر به کانال سر بزنید.",
       "url": "https://eitaa.com/lengedampaei",
       "active": true,
       "placement": [
