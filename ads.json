@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-24",
+  "ads": [
+    {
+      "id": "leng-dampaei",
+      "image": "https://raw.githubusercontent.com/sahroudsgb-rgb/SAHROUD-Ads/main/ad-02.png",
+      "title": "لنگ دمپایی",
+      "description": "مشاهده اطلاعات و ورود به کانال ایتا",
+      "url": "https://eitaa.com/lengedampaei",
+      "active": true,
+      "placement": [
+        "gambegam"
+      ]
+    }
+  ]
+}
